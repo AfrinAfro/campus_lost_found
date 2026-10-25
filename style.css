@@ -1,0 +1,47 @@
+* { box-sizing: border-box; }
+body {
+    margin: 0; font-family: Arial, sans-serif; color: #243047;
+    background: #f4f7fb; line-height: 1.5;
+}
+header { background: #173b68; color: white; padding: 18px 5%; }
+header h1 { margin: 0 0 8px; font-size: 25px; }
+nav { display: flex; flex-wrap: wrap; gap: 14px; }
+nav a { color: white; text-decoration: none; font-weight: bold; }
+nav a:hover { text-decoration: underline; }
+main { max-width: 1100px; margin: 28px auto; padding: 0 16px; }
+.hero, .panel {
+    background: white; border-radius: 10px; padding: 22px;
+    margin-bottom: 20px; box-shadow: 0 2px 10px #152b4410;
+}
+.hero h2 { margin-top: 0; color: #173b68; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+.card { background: #fff; padding: 20px; border-radius: 10px; border: 1px solid #dce5ef; }
+.card h3 { margin-top: 0; }
+label { display: block; font-weight: bold; margin: 12px 0 5px; }
+input, textarea, select {
+    width: 100%; padding: 10px; border: 1px solid #bdc9d8;
+    border-radius: 6px; font: inherit; background: white;
+}
+textarea { min-height: 80px; resize: vertical; }
+button, .button {
+    display: inline-block; margin-top: 14px; padding: 10px 15px;
+    border: 0; border-radius: 6px; background: #1c5b9b; color: white;
+    cursor: pointer; text-decoration: none; font: inherit;
+}
+button:hover, .button:hover { background: #123e6c; }
+.button.secondary { background: #64748b; }
+.button.danger { background: #b42318; }
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { padding: 10px; border: 1px solid #dce5ef; text-align: left; vertical-align: top; }
+th { background: #eaf1f8; }
+.table-wrap { overflow-x: auto; }
+.notice { background: #e7f6ec; padding: 12px; border-radius: 6px; margin-bottom: 15px; }
+.error { background: #ffeded; padding: 12px; border-radius: 6px; margin-bottom: 15px; }
+.small { color: #64748b; font-size: 14px; }
+footer { text-align: center; padding: 20px; color: #64748b; }
+.inline-form { display: inline; }
+.inline-form button { margin: 2px; }
+@media (max-width: 600px) {
+    header { padding: 16px; }
+    th, td { padding: 7px; font-size: 14px; }
+}
